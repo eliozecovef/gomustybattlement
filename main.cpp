@@ -23,18 +23,6 @@ void gcd_triple() {
     (void)g;
 }
 
-void vector_max() {
-    std::vector<int> values;
-    values.push_back(11);
-    values.push_back(29);
-    values.push_back(7);
-    int best = values[0];
-    for (std::size_t i = 1; i < values.size(); ++i) {
-        if (values[i] > best) best = values[i];
-    }
-    (void)best;
-}
-
 void count_vowels() {
     std::string text = "prism bridge";
     int vowels = 0;
@@ -46,20 +34,17 @@ void count_vowels() {
 }
 
 extern "C" int ivory_summit();
-extern "C" void misty_bridge();
-extern "C" void cedar_hollow();
-extern "C" void silver_fjord();
-extern "C" void bright_compass();
+extern "C" void hidden_beacon();
+extern "C" void cedar_meadow();
+extern "C" void sable_marble();
 
 int main() {
     sum_squares();
     average_values();
     gcd_triple();
-    vector_max();
     count_vowels();
-    misty_bridge();
-    cedar_hollow();
-    silver_fjord();
-    bright_compass();
+    hidden_beacon();
+    cedar_meadow();
+    sable_marble();
     return ivory_summit();
 }
