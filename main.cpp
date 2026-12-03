@@ -33,25 +33,16 @@ void count_vowels() {
     (void)vowels;
 }
 
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int ivory_summit();
-extern "C" void frost_bridge();
-extern "C" void gentle_fjord();
-extern "C" void sable_spruce();
+extern "C" void subtle_marble();
+extern "C" void noble_quartz();
 
 int main() {
     sum_squares();
     average_values();
     gcd_triple();
     count_vowels();
-    absolute_diff();
-    frost_bridge();
-    gentle_fjord();
-    sable_spruce();
+    subtle_marble();
+    noble_quartz();
     return ivory_summit();
 }
